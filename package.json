@@ -1,0 +1,16 @@
+{
+  "name": "flowtelic-research-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated, vendor-neutral catalogue of freely available academic and educational resources.",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "check-links": "node scripts/check-links.js",
+    "verify-licenses": "node scripts/verify-licenses.js",
+    "generate-index": "node scripts/generate-index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

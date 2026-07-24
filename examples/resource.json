@@ -1,0 +1,45 @@
+{
+  "id": "example-open-access-overview",
+  "title": "Example Open Access Overview",
+  "subtitle": "A placeholder record for contributors",
+  "authors": [
+    "Ada Example",
+    "Grace Sample"
+  ],
+  "year": 2024,
+  "publisher": "Example University Press",
+  "doi": "10.5555/example.doi",
+  "isbn": null,
+  "type": "paper",
+  "category": "computer-science",
+  "topics": [
+    "open access",
+    "scholarly communication"
+  ],
+  "keywords": [
+    "metadata",
+    "catalogue",
+    "example"
+  ],
+  "language": "en",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "repository": "https://example.org/repository/example-open-access-overview",
+  "homepage": "https://example.org/papers/example-open-access-overview",
+  "pdf_url": "https://example.org/papers/example-open-access-overview.pdf",
+  "mirror_url": null,
+  "checksum_sha256": null,
+  "pages": 12,
+  "filesize": 524288,
+  "contains_images": true,
+  "contains_tables": true,
+  "contains_equations": false,
+  "contains_code": false,
+  "ocr_required": false,
+  "difficulty": "introductory",
+  "reading_time_minutes": 25,
+  "abstract": "This is an illustrative resource record. It is not a real paper. Contributors should replace example values with verified metadata for actual works.",
+  "redistributable": true,
+  "last_verified": "2026-07-24",
+  "notes": "Example only. Do not treat URLs as live sources. redistributable is true here solely to demonstrate a CC-BY work; still do not mirror unless the real licence permits it."
+}

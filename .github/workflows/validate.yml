@@ -1,0 +1,34 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate catalogue JSON
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate JSON parse and basic ID uniqueness
+        run: node scripts/validate.js
+
+      - name: Verify licence metadata (placeholder)
+        run: node scripts/verify-licenses.js
+
+      - name: Generate index summary (placeholder)
+        run: node scripts/generate-index.js
+
+      # Placeholders for forthcoming checks:
+      # - Full JSON Schema validation (resource + collection)
+      # - Duplicate detection beyond IDs (DOI / ISBN / URL)
+      # - JSON formatting / pretty-print enforcement
+      # - Checksum verification for mirrored artefacts
