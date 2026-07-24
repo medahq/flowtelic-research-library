@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/medahq/flowtelic-research-library/main/schema/resource.schema.json",
+  "title": "Flowtelic Research Library Resource",
+  "description": "Metadata describing a freely available academic or educational resource.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "authors",
+    "year",
+    "type",
+    "category",
+    "language",
+    "license",
+    "redistributable",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable unique identifier (lowercase kebab-case). Must be unique across the entire catalogue.",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 128
+    },
+    "title": {
+      "type": "string",
+      "description": "Primary title of the work.",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": ["string", "null"],
+      "description": "Optional subtitle."
+    },
+    "authors": {
+      "type": "array",
+      "description": "Ordered list of author or creator names.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "year": {
+      "type": "integer",
+      "description": "Year of publication or release.",
+      "minimum": 1000,
+      "maximum": 2100
+    },
+    "publisher": {
+      "type": ["string", "null"],
+      "description": "Publisher, journal, platform, or issuing organisation."
+    },
+    "doi": {
+      "type": ["string", "null"],
+      "description": "Digital Object Identifier, without the https://doi.org/ prefix when possible."
+    },
+    "isbn": {
+      "type": ["string", "null"],
+      "description": "ISBN-10 or ISBN-13, if applicable."
+    },
+    "type": {
+      "type": "string",
+      "description": "Resource type.",
+      "enum": [
+        "paper",
+        "book",
+        "chapter",
+        "video",
+        "dataset",
+        "course",
+        "lecture",
+        "thesis",
+        "report",
+        "software",
+        "other"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Primary subject category (typically matches a catalogue filename stem).",
+      "enum": [
+        "psychology",
+        "economics",
+        "behavioural-science",
+        "storytelling",
+        "mathematics",
+        "chemistry",
+        "biology",
+        "computer-science",
+        "philosophy",
+        "physics"
+      ]
+    },
+    "topics": {
+      "type": "array",
+      "description": "Subject topics for browsing and filtering.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "default": []
+    },
+    "keywords": {
+      "type": "array",
+      "description": "Free-form keywords for search.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "default": []
+    },
+    "language": {
+      "type": "string",
+      "description": "Primary language as a BCP 47 / ISO 639-1 code (e.g. en, fr, de).",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+    },
+    "license": {
+      "type": "string",
+      "description": "Short licence identifier (e.g. CC-BY-4.0, CC0-1.0, Public Domain)."
+    },
+    "license_url": {
+      "type": ["string", "null"],
+      "description": "URL to the full licence text.",
+      "format": "uri"
+    },
+    "repository": {
+      "type": ["string", "null"],
+      "description": "Canonical repository or archival URL (e.g. arXiv, Zenodo, institutional repo).",
+      "format": "uri"
+    },
+    "homepage": {
+      "type": ["string", "null"],
+      "description": "Project or landing-page URL.",
+      "format": "uri"
+    },
+    "pdf_url": {
+      "type": ["string", "null"],
+      "description": "Direct URL to a freely downloadable PDF, if available.",
+      "format": "uri"
+    },
+    "mirror_url": {
+      "type": ["string", "null"],
+      "description": "URL or path to a redistributable mirror within this project, if any.",
+      "format": "uri"
+    },
+    "checksum_sha256": {
+      "type": ["string", "null"],
+      "description": "SHA-256 checksum of the primary downloadable artefact, lowercase hex.",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "pages": {
+      "type": ["integer", "null"],
+      "description": "Page count for documents, if known.",
+      "minimum": 1
+    },
+    "filesize": {
+      "type": ["integer", "null"],
+      "description": "File size in bytes for the primary artefact, if known.",
+      "minimum": 0
+    },
+    "contains_images": {
+      "type": "boolean",
+      "description": "Whether the resource contains meaningful images or figures.",
+      "default": false
+    },
+    "contains_tables": {
+      "type": "boolean",
+      "description": "Whether the resource contains tables.",
+      "default": false
+    },
+    "contains_equations": {
+      "type": "boolean",
+      "description": "Whether the resource contains mathematical equations.",
+      "default": false
+    },
+    "contains_code": {
+      "type": "boolean",
+      "description": "Whether the resource contains source code or runnable examples.",
+      "default": false
+    },
+    "ocr_required": {
+      "type": "boolean",
+      "description": "Whether OCR is likely required to extract usable text.",
+      "default": false
+    },
+    "difficulty": {
+      "type": ["string", "null"],
+      "description": "Approximate difficulty for learners.",
+      "enum": ["introductory", "intermediate", "advanced", "expert", null]
+    },
+    "reading_time_minutes": {
+      "type": ["integer", "null"],
+      "description": "Estimated reading or viewing time in minutes.",
+      "minimum": 1
+    },
+    "abstract": {
+      "type": ["string", "null"],
+      "description": "Short abstract or description."
+    },
+    "redistributable": {
+      "type": "boolean",
+      "description": "True only if the licence explicitly permits redistribution of the work."
+    },
+    "last_verified": {
+      "type": "string",
+      "description": "ISO-8601 date (YYYY-MM-DD) when links and licence were last verified.",
+      "format": "date"
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Maintainer notes (licence evidence, caveats, mirror rationale, etc.)."
+    }
+  }
+}

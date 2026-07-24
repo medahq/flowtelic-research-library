@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/medahq/flowtelic-research-library/main/schema/collection.schema.json",
+  "title": "Flowtelic Research Library Collection",
+  "description": "A curated, ordered learning path referencing catalogue resources.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "description",
+    "difficulty",
+    "estimated_hours",
+    "prerequisites",
+    "resources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable unique collection identifier (lowercase kebab-case).",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 128
+    },
+    "title": {
+      "type": "string",
+      "description": "Collection title.",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "description": "What learners will gain from this path.",
+      "minLength": 1
+    },
+    "category": {
+      "type": ["string", "null"],
+      "description": "Optional primary category for organisation.",
+      "enum": [
+        "psychology",
+        "economics",
+        "behavioural-science",
+        "storytelling",
+        "mathematics",
+        "chemistry",
+        "biology",
+        "computer-science",
+        "philosophy",
+        "physics",
+        null
+      ]
+    },
+    "difficulty": {
+      "type": "string",
+      "description": "Overall difficulty of the path.",
+      "enum": ["introductory", "intermediate", "advanced", "expert"]
+    },
+    "estimated_hours": {
+      "type": "number",
+      "description": "Estimated hours to complete the collection.",
+      "minimum": 0.5
+    },
+    "prerequisites": {
+      "type": "array",
+      "description": "Skills, courses, or concepts expected before starting.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "default": []
+    },
+    "resources": {
+      "type": "array",
+      "description": "Ordered list of catalogue resource references.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "role"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Catalogue resource id.",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "role": {
+            "type": "string",
+            "description": "How this resource is used in the path.",
+            "enum": [
+              "core",
+              "optional",
+              "primer",
+              "deep-dive",
+              "exercise",
+              "reference"
+            ]
+          },
+          "notes": {
+            "type": ["string", "null"],
+            "description": "Optional guidance for this step in the path."
+          }
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "description": "Optional tags for discovery.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "default": []
+    },
+    "language": {
+      "type": ["string", "null"],
+      "description": "Primary language of the collection materials.",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+    },
+    "last_updated": {
+      "type": ["string", "null"],
+      "description": "ISO-8601 date when the collection was last updated.",
+      "format": "date"
+    }
+  }
+}

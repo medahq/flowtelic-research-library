@@ -1,0 +1,46 @@
+{
+  "id": "learning-psychology-foundations",
+  "title": "Learning Psychology",
+  "description": "An illustrative curated path covering foundational psychology papers, textbooks, and lectures. This example shows how collections reference catalogue resource IDs in order.",
+  "category": "psychology",
+  "difficulty": "introductory",
+  "estimated_hours": 40,
+  "prerequisites": [
+    "Curiosity about human behaviour",
+    "Comfort reading scientific prose"
+  ],
+  "resources": [
+    {
+      "id": "example-psych-primer-video",
+      "role": "primer",
+      "notes": "Start here for vocabulary and framing."
+    },
+    {
+      "id": "example-psych-textbook",
+      "role": "core",
+      "notes": "Primary reading for weeks 1–4."
+    },
+    {
+      "id": "example-psych-classic-paper-1",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "example-psych-classic-paper-2",
+      "role": "deep-dive",
+      "notes": "Optional deepening after the textbook chapters on cognition."
+    },
+    {
+      "id": "example-psych-methods-paper",
+      "role": "reference",
+      "notes": "Keep handy while evaluating empirical claims."
+    }
+  ],
+  "tags": [
+    "psychology",
+    "foundations",
+    "learning-path"
+  ],
+  "language": "en",
+  "last_updated": "2026-07-24"
+}
