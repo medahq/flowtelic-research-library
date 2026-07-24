@@ -125,6 +125,80 @@ Longer-term plans are documented in [docs/roadmap.md](docs/roadmap.md).
 
 ---
 
+## Populating the library
+
+### Install
+
+```bash
+git clone https://github.com/medahq/flowtelic-research-library.git
+cd flowtelic-research-library
+npm install
+```
+
+### Configure
+
+```bash
+cp .env.example .env
+```
+
+Set:
+
+```dotenv
+OPENALEX_API_KEY=your_openalex_api_key
+CONTACT_EMAIL=your@email.example
+USER_AGENT=FlowtelicResearchLibrary/1.0
+```
+
+Create an OpenAlex API key:
+
+- https://openalex.org/
+- https://developers.openalex.org/api-reference/authentication
+
+All outbound requests include an identifiable `User-Agent`; when `CONTACT_EMAIL` is set it is appended for repository operators.
+
+### Test with a dry run
+
+```bash
+npm run ingest:dry-run -- --subject mathematics --limit 5
+```
+
+Dry runs call live repository APIs and verify candidate PDF links but do not write catalogue or collection files.
+
+### Populate one subject
+
+```bash
+npm run ingest:mathematics -- --limit 20
+```
+
+### Populate the complete starter library
+
+```bash
+npm run ingest
+```
+
+### Resume an interrupted run
+
+```bash
+npm run ingest:resume
+```
+
+### Validate output
+
+```bash
+npm run validate
+npm run check-links
+```
+
+### Regenerate exports
+
+```bash
+npm run generate
+```
+
+If a provider daily allowance is reached (for example OpenAlex), ingestion stops cleanly and can be resumed later with checkpoints instead of bypassing rate limits.
+
+---
+
 ## FAQ
 
 **Is this a PDF repository?**  

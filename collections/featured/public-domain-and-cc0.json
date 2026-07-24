@@ -1,0 +1,26 @@
+{
+  "id": "featured-public-domain-and-cc0",
+  "title": "Public Domain and CC0",
+  "description": "Resources with public domain or CC0 licences.",
+  "category": null,
+  "difficulty": "introductory",
+  "estimated_hours": 8,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc6527253",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc5217645",
+      "role": "core",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.289Z"
+}

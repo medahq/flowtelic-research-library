@@ -1,0 +1,66 @@
+{
+  "id": "behavioural-science-cognitive-biases",
+  "title": "Cognitive Biases",
+  "description": "Research on biases, judgement and risk perception.",
+  "category": "behavioural-science",
+  "difficulty": "intermediate",
+  "estimated_hours": 10,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc13298375",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12937374",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11207807",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13301517",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12939647",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13297277",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13298963",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12937640",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12986682",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13297653",
+      "role": "deep-dive",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.287Z"
+}

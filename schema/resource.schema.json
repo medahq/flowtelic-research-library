@@ -212,6 +212,57 @@
     "notes": {
       "type": ["string", "null"],
       "description": "Maintainer notes (licence evidence, caveats, mirror rationale, etc.)."
+    },
+    "repository_id": {
+      "type": ["string", "null"],
+      "description": "Repository-native identifier."
+    },
+    "pdf_verified": {
+      "type": "boolean",
+      "description": "Whether pdf_url was programmatically verified as direct PDF."
+    },
+    "pdf_verified_at": {
+      "type": ["string", "null"],
+      "description": "ISO-8601 timestamp of PDF verification.",
+      "format": "date-time"
+    },
+    "relevance_score": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "relevance_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_identifiers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["repository", "landingPageUrl", "pdfUrl"],
+        "properties": {
+          "repository": {
+            "type": "string"
+          },
+          "landingPageUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "pdfUrl": {
+            "type": ["string", "null"],
+            "format": "uri"
+          }
+        }
+      }
     }
   }
 }
