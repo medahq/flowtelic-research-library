@@ -18,7 +18,15 @@ downloads/*.zip
 downloads/*.ndjson
 !downloads/README.md
 !downloads/.gitkeep
+!downloads/resources.json
+!downloads/resources.csv
+!downloads/collections.json
+!downloads/manifest.json
 
 # Env / secrets
 .env
 .env.*
+
+# Ingestion runtime
+.cache/
+.checkpoints/

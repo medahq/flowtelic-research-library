@@ -1,14 +1,11 @@
 name: Link check
 
 on:
-  schedule:
-    # Weekly Monday 06:00 UTC
-    - cron: "0 6 * * 1"
   workflow_dispatch:
   pull_request:
     paths:
       - "catalogue/**"
-      - "scripts/check-links.js"
+      - "scripts/check-links.ts"
       - ".github/workflows/link-check.yml"
 
 jobs:
@@ -23,12 +20,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+          cache: "npm"
 
-      - name: Run link checker (placeholder)
-        run: node scripts/check-links.js
+      - name: Install dependencies
+        run: npm ci
 
-      # Placeholders for forthcoming checks:
-      # - HTTP HEAD/GET with timeouts and retries
-      # - Rate limiting and host allowlists
-      # - Failure summaries annotated on PRs
-      # - Optional soft-fail vs hard-fail modes for scheduled runs
+      - name: Run link checker
+        run: npm run check-links

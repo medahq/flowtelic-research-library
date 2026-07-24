@@ -1,0 +1,76 @@
+name: Manual Ingestion
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "Optional subject filter"
+        required: false
+        type: choice
+        options:
+          - ""
+          - psychology
+          - economics
+          - behavioural-science
+          - storytelling
+          - mathematics
+          - chemistry
+          - biology
+      limit:
+        description: "Optional per-subject limit"
+        required: false
+        type: string
+      dry_run:
+        description: "Run without writing catalogue files"
+        required: false
+        default: true
+        type: boolean
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run ingestion
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          USER_AGENT: FlowtelicResearchLibrary/1.0
+        run: |
+          ARGS=""
+          if [ "${{ inputs.subject }}" != "" ]; then ARGS="$ARGS --subject ${{ inputs.subject }}"; fi
+          if [ "${{ inputs.limit }}" != "" ]; then ARGS="$ARGS --limit ${{ inputs.limit }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          npm run ingest -- $ARGS
+
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: ingestion-reports
+          path: |
+            reports/latest-ingestion.json
+            reports/latest-validation.json
+            reports/rejected-resources.json
+
+      - name: Create pull request with changes
+        if: ${{ inputs.dry_run != true }}
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: update ingested research catalogue"
+          branch: "cursor/manual-ingestion-${{ github.run_id }}"
+          title: "chore: update ingested research catalogue"
+          body: "Automated ingestion run from workflow_dispatch."

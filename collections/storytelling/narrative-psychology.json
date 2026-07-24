@@ -1,0 +1,66 @@
+{
+  "id": "storytelling-narrative-psychology",
+  "title": "Narrative Psychology",
+  "description": "Narrative identity and psychology-focused storytelling research.",
+  "category": "storytelling",
+  "difficulty": "intermediate",
+  "estimated_hours": 10,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc11203751",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc4306759",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc7515404",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc7514573",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11151657",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12939136",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc10183677",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc7736709",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12937883",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13295937",
+      "role": "deep-dive",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.287Z"
+}

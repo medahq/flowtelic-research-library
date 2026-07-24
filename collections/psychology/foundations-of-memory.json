@@ -1,0 +1,66 @@
+{
+  "id": "psychology-foundations-of-memory",
+  "title": "Foundations of Memory",
+  "description": "Core open papers on memory and cognitive foundations.",
+  "category": "psychology",
+  "difficulty": "intermediate",
+  "estimated_hours": 12,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc13295337",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13297052",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12939077",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11204632",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11202122",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11069029",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc10915060",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc11202047",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13300457",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13295551",
+      "role": "deep-dive",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.285Z"
+}

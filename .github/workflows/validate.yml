@@ -1,13 +1,13 @@
 name: Validate
 
 on:
+  pull_request:
   push:
     branches: [main]
-  pull_request:
 
 jobs:
   validate:
-    name: Validate catalogue JSON
+    name: Test and validate
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -17,18 +17,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+          cache: "npm"
 
-      - name: Validate JSON parse and basic ID uniqueness
-        run: node scripts/validate.js
+      - name: Install dependencies
+        run: npm ci
 
-      - name: Verify licence metadata (placeholder)
-        run: node scripts/verify-licenses.js
+      - name: Run tests
+        run: npm test
 
-      - name: Generate index summary (placeholder)
-        run: node scripts/generate-index.js
-
-      # Placeholders for forthcoming checks:
-      # - Full JSON Schema validation (resource + collection)
-      # - Duplicate detection beyond IDs (DOI / ISBN / URL)
-      # - JSON formatting / pretty-print enforcement
-      # - Checksum verification for mirrored artefacts
+      - name: Validate catalogue
+        run: npm run validate

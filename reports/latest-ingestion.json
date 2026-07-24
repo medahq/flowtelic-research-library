@@ -1,0 +1,31 @@
+{
+  "startedAt": "2026-07-24T17:16:53.915Z",
+  "finishedAt": "2026-07-24T17:32:57.045Z",
+  "options": {
+    "dryRun": false,
+    "resume": false,
+    "refresh": true,
+    "verifyExisting": false
+  },
+  "retries": 0,
+  "rateLimitResponses": 0,
+  "candidatesAccepted": 136,
+  "candidatesRejected": 86,
+  "pdfsVerified": 136,
+  "countsBySubject": {
+    "psychology": 20,
+    "economics": 20,
+    "behavioural-science": 20,
+    "storytelling": 16,
+    "mathematics": 20,
+    "chemistry": 20,
+    "biology": 20
+  },
+  "countsByLicense": {
+    "CC-BY-4.0": 136
+  },
+  "countsBySource": {
+    "PMC": 136
+  },
+  "openAlexKeyConfigured": false
+}

@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "behavioural-science-choice-and-behaviour-change",
+    "title": "Choice and Behaviour Change",
+    "description": "Choice architecture, nudges and behaviour change studies.",
+    "category": "behavioural-science",
+    "difficulty": "intermediate",
+    "estimated_hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13295617",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13301517",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939647",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298375",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297277",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298963",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937640",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12986682",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297653",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300382",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.287Z"
+  },
+  {
+    "id": "behavioural-science-cognitive-biases",
+    "title": "Cognitive Biases",
+    "description": "Research on biases, judgement and risk perception.",
+    "category": "behavioural-science",
+    "difficulty": "intermediate",
+    "estimated_hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13298375",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937374",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11207807",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13301517",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939647",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297277",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298963",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937640",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12986682",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297653",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.287Z"
+  },
+  {
+    "id": "biology-cells-brains-and-systems",
+    "title": "Cells, Brains, and Systems",
+    "description": "Cell biology, neuroscience and systems biology material.",
+    "category": "biology",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13297927",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297729",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299585",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297730",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298981",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298861",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13302197",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298171",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299444",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298521",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.289Z"
+  },
+  {
+    "id": "biology-evolution-and-genetics",
+    "title": "Evolution and Genetics",
+    "description": "Evolutionary and genetics-focused literature.",
+    "category": "biology",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13297927",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297729",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299585",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297730",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298171",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299444",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298521",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298981",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298861",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13302197",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.288Z"
+  },
+  {
+    "id": "chemistry-foundations-of-chemistry",
+    "title": "Foundations of Chemistry",
+    "description": "Foundational chemistry open research and reviews.",
+    "category": "chemistry",
+    "difficulty": "introductory",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13300309",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12943558",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299348",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12941137",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297764",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300036",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298494",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300293",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13296646",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298175",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.288Z"
+  },
+  {
+    "id": "chemistry-materials-and-catalysis",
+    "title": "Materials and Catalysis",
+    "description": "Catalysis and materials chemistry resources.",
+    "category": "chemistry",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13300309",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12943558",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13299348",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12941137",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297764",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300036",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298494",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300293",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13296646",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298175",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.288Z"
+  },
+  {
+    "id": "economics-behavioural-economics",
+    "title": "Behavioural Economics",
+    "description": "Foundational and modern behavioural economics research.",
+    "category": "economics",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc3647164",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8380297",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc9845829",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12995317",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939089",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10684069",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8667021",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8860293",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8612824",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8718485",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.286Z"
+  },
+  {
+    "id": "economics-markets-and-decision-making",
+    "title": "Markets and Decision-Making",
+    "description": "Market behaviour and decision science resources.",
+    "category": "economics",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc3647164",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8380297",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc9845829",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12995317",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939089",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10684069",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8667021",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8860293",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8612824",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc8718485",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.286Z"
+  },
+  {
+    "id": "featured-beginner-friendly",
+    "title": "Beginner-Friendly",
+    "description": "Accessible starter papers across subjects.",
+    "category": null,
+    "difficulty": "introductory",
+    "estimated_hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13295337",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297052",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939077",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11204632",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202122",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11069029",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10915060",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202047",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295551",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295458",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.289Z"
+  },
+  {
+    "id": "featured-commercial-reuse-allowed",
+    "title": "Commercial Reuse Allowed",
+    "description": "Resources that permit commercial reuse.",
+    "category": null,
+    "difficulty": "introductory",
+    "estimated_hours": 8,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13295337",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297052",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939077",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11204632",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202122",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11069029",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10915060",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202047",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295551",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295458",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.289Z"
+  },
+  {
+    "id": "featured-public-domain-and-cc0",
+    "title": "Public Domain and CC0",
+    "description": "Resources with public domain or CC0 licences.",
+    "category": null,
+    "difficulty": "introductory",
+    "estimated_hours": 8,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc6527253",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc5217645",
+        "role": "core",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.289Z"
+  },
+  {
+    "id": "mathematics-chaos-and-dynamical-systems",
+    "title": "Chaos and Dynamical Systems",
+    "description": "Classic and current papers on dynamical systems and chaos.",
+    "category": "mathematics",
+    "difficulty": "advanced",
+    "estimated_hours": 14,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13298719",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7514270",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12944082",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295580",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298142",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937903",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11200848",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10042430",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12047215",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297899",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.287Z"
+  },
+  {
+    "id": "mathematics-probability-and-uncertainty",
+    "title": "Probability and Uncertainty",
+    "description": "Probability, statistics, and uncertainty-focused resources.",
+    "category": "mathematics",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13297851",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12944082",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295580",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298142",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937903",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11200848",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10042430",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12047215",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13298719",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7514270",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.288Z"
+  },
+  {
+    "id": "psychology-foundations-of-memory",
+    "title": "Foundations of Memory",
+    "description": "Core open papers on memory and cognitive foundations.",
+    "category": "psychology",
+    "difficulty": "intermediate",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13295337",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297052",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939077",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11204632",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202122",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11069029",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10915060",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202047",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13300457",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295551",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.285Z"
+  },
+  {
+    "id": "psychology-how-we-learn",
+    "title": "How We Learn",
+    "description": "Research exploring learning, attention and metacognition.",
+    "category": "psychology",
+    "difficulty": "introductory",
+    "estimated_hours": 12,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc13295337",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11069029",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13296207",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13297052",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939077",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11204632",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202122",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10915060",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11202047",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295551",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.286Z"
+  },
+  {
+    "id": "storytelling-narrative-psychology",
+    "title": "Narrative Psychology",
+    "description": "Narrative identity and psychology-focused storytelling research.",
+    "category": "storytelling",
+    "difficulty": "intermediate",
+    "estimated_hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc11203751",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc4306759",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7515404",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7514573",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11151657",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939136",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10183677",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7736709",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937883",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295937",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.287Z"
+  },
+  {
+    "id": "storytelling-storytelling-and-persuasion",
+    "title": "Storytelling and Persuasion",
+    "description": "Narrative persuasion and story comprehension resources.",
+    "category": "storytelling",
+    "difficulty": "intermediate",
+    "estimated_hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {
+        "id": "europepmc-pmc-pmc11203751",
+        "role": "primer",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc4306759",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7515404",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7514573",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc11151657",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12939136",
+        "role": "core",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc10183677",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc7736709",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc12937883",
+        "role": "deep-dive",
+        "notes": null
+      },
+      {
+        "id": "europepmc-pmc-pmc13295937",
+        "role": "deep-dive",
+        "notes": null
+      }
+    ],
+    "tags": [],
+    "language": "en",
+    "last_updated": "2026-07-24",
+    "generated": true,
+    "generated_at": "2026-07-24T17:38:33.287Z"
+  }
+]

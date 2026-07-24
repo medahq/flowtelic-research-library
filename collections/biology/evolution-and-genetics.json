@@ -1,0 +1,66 @@
+{
+  "id": "biology-evolution-and-genetics",
+  "title": "Evolution and Genetics",
+  "description": "Evolutionary and genetics-focused literature.",
+  "category": "biology",
+  "difficulty": "intermediate",
+  "estimated_hours": 12,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc13297927",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13297729",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13299585",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13297730",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13298171",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13299444",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13298521",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13298981",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13298861",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc13302197",
+      "role": "deep-dive",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.288Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "economics-markets-and-decision-making",
+  "title": "Markets and Decision-Making",
+  "description": "Market behaviour and decision science resources.",
+  "category": "economics",
+  "difficulty": "intermediate",
+  "estimated_hours": 12,
+  "prerequisites": [],
+  "resources": [
+    {
+      "id": "europepmc-pmc-pmc3647164",
+      "role": "primer",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc8380297",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc9845829",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12995317",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc12939089",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc10684069",
+      "role": "core",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc8667021",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc8860293",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc8612824",
+      "role": "deep-dive",
+      "notes": null
+    },
+    {
+      "id": "europepmc-pmc-pmc8718485",
+      "role": "deep-dive",
+      "notes": null
+    }
+  ],
+  "tags": [],
+  "language": "en",
+  "last_updated": "2026-07-24",
+  "generated": true,
+  "generated_at": "2026-07-24T17:38:33.286Z"
+}

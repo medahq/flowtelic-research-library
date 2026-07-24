@@ -1,16 +1,42 @@
 {
   "name": "flowtelic-research-library",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Curated, vendor-neutral catalogue of freely available academic and educational resources.",
   "scripts": {
-    "validate": "node scripts/validate.js",
-    "check-links": "node scripts/check-links.js",
-    "verify-licenses": "node scripts/verify-licenses.js",
-    "generate-index": "node scripts/generate-index.js"
+    "ingest": "tsx scripts/ingest/cli.ts",
+    "ingest:dry-run": "tsx scripts/ingest/cli.ts --dry-run",
+    "ingest:psychology": "tsx scripts/ingest/cli.ts --subject psychology",
+    "ingest:economics": "tsx scripts/ingest/cli.ts --subject economics",
+    "ingest:behavioural-science": "tsx scripts/ingest/cli.ts --subject behavioural-science",
+    "ingest:storytelling": "tsx scripts/ingest/cli.ts --subject storytelling",
+    "ingest:mathematics": "tsx scripts/ingest/cli.ts --subject mathematics",
+    "ingest:chemistry": "tsx scripts/ingest/cli.ts --subject chemistry",
+    "ingest:biology": "tsx scripts/ingest/cli.ts --subject biology",
+    "ingest:resume": "tsx scripts/ingest/cli.ts --resume",
+    "validate": "tsx scripts/validate.ts",
+    "check-links": "tsx scripts/check-links.ts",
+    "generate": "tsx scripts/ingest/generate-exports.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "csv-stringify": "^6.5.2",
+    "dotenv": "^17.2.1",
+    "fast-xml-parser": "^5.2.5",
+    "p-limit": "^7.1.1",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4",
+    "zod": "^4.1.5"
+  }
 }

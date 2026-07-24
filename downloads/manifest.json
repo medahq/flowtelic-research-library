@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-07-24T17:38:37.749Z",
+  "resourceCount": 138,
+  "collectionCount": 17,
+  "countsBySubject": {
+    "psychology": 20,
+    "economics": 20,
+    "behavioural-science": 21,
+    "storytelling": 16,
+    "mathematics": 20,
+    "chemistry": 20,
+    "biology": 21
+  },
+  "countsByRepository": {
+    "PMC": 138
+  },
+  "countsByLicense": {
+    "CC-BY-4.0": 136,
+    "CC0-1.0": 2
+  },
+  "verifiedPdfCount": 138,
+  "schemaVersion": "1.0.0"
+}
