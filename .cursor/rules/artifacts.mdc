@@ -1,0 +1,99 @@
+---
+description: Share screenshots, recordings and other artifacts as expiring links
+globs:
+alwaysApply: true
+---
+
+# Sharing and reading artifacts
+
+Visual artifacts — screenshots, screen recordings, generated images, PDFs,
+rendered reports — go to the artifact service at https://preview.meda.io. Never
+paste them into the conversation as base64, and never commit them to the repo.
+
+## Getting the upload token
+
+Uploading needs a bearer token. Resolve it in this order, and export it once per
+session rather than fetching it repeatedly:
+
+1. If `$EVIDENCE_TOKEN` is already set in the environment, use it.
+2. Otherwise read it from the cluster:
+
+   ```bash
+   export EVIDENCE_TOKEN=$(KUBECONFIG=~/.k3s-preview/admin.kubeconfig \
+     kubectl -n evidence get secret evidence-secrets \
+     -o jsonpath='{.data.UPLOAD_TOKEN}' | base64 -d)
+   ```
+
+3. If that fails too — no kubeconfig, no cluster access — use the offline
+   fallback at the bottom of this file. Do not guess a token, and do not ask
+   the user to paste one.
+
+Never print the token, never echo it, and never write it into a file inside the
+repo.
+
+## Storing an artifact
+
+```bash
+curl -sS --max-time 120 -X POST https://preview.meda.io/upload \
+  -H "Authorization: Bearer $EVIDENCE_TOKEN" \
+  -F file=@screenshot.png \
+  -F title="Login screen after the padding fix" \
+  -F note="Button no longer clipped at 375px" \
+  | python3 -c 'import sys,json; print(json.load(sys.stdin)["url"])'
+```
+
+Give the human the `url` field — it opens a page that renders the image or plays
+the video. Use `direct_url` only when a machine needs the raw bytes.
+
+Always set `title` and `note`. They become the heading and caption, and they are
+what make a link intelligible a week later. Add `-F ttl=24h` for throwaway
+evidence (default 7 days, maximum 30; accepts `30m` / `24h` / `7d`).
+
+## Reading an artifact
+
+Given any preview.meda.io link, fetch the file by swapping `/v/` for `/f/`:
+
+```
+https://preview.meda.io/v/<id>   viewer page — returns HTML
+https://preview.meda.io/f/<id>   the raw file — this is what you want
+
+curl -sS -o artifact.png https://preview.meda.io/f/<id>
+```
+
+Reading needs no token. Never curl a `/v/` URL expecting file content; you will
+get the HTML page, and you should not try to parse it. Use `/f/`.
+
+To list what has been uploaded (needs the token):
+
+```bash
+curl -sS https://preview.meda.io/api/uploads -H "Authorization: Bearer $EVIDENCE_TOKEN"
+```
+
+## Fallback when the service is unavailable
+
+If the upload fails — connection refused, timeout, 5xx, or no token obtainable —
+**do not silently drop the artifact and do not retry in a loop.** Fall back to
+sharing it in the conversation:
+
+1. Save the file somewhere stable outside the repo, e.g.
+   `~/Desktop/artifacts/<short-description>-<n>.png`.
+2. Tell the user the absolute path, and say plainly that preview.meda.io was
+   unreachable so they know why the link is missing.
+3. If your client can display a local image inline, show it that way.
+4. For a small text artifact — a diff, a log excerpt, a short report — just put
+   the content directly in the conversation instead.
+
+A missing artifact is worse than an inconvenient one. Always hand over something.
+
+## Rules
+
+- Anyone with a link can read it; there is no login. Never upload `.env` files,
+  credentials, customer data, or anything you would not paste into a public URL.
+- Links expire, 7 days by default. This is a handoff buffer, not storage.
+  Anything that must persist belongs in the repo or a real bucket.
+- Maximum 512 MB per file. If a recording is larger, shorten it or lower the
+  resolution rather than splitting it.
+- Only images, video, audio, PDFs and plain text preview in the browser.
+  Everything else downloads instead. That is deliberate.
+- Local scratch files that are not being shared stay in your temp directory.
+  Do not upload them.
