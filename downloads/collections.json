@@ -430,11 +430,6 @@
         "notes": null
       },
       {
-        "id": "europepmc-pmc-pmc10684069",
-        "role": "core",
-        "notes": null
-      },
-      {
         "id": "europepmc-pmc-pmc8667021",
         "role": "deep-dive",
         "notes": null
@@ -492,11 +487,6 @@
       },
       {
         "id": "europepmc-pmc-pmc12939089",
-        "role": "core",
-        "notes": null
-      },
-      {
-        "id": "europepmc-pmc-pmc10684069",
         "role": "core",
         "notes": null
       },
